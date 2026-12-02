@@ -1,7 +1,9 @@
 # Changelog
 
-## Unreleased
+## 1.2.2 — 2026-12-02
 
+- Fix: model documentation links pointed at `https://docs.hiapi.ai/models/video/seedance-2-5/`, which returns 404. SKILL.md, README (en/zh), llms-install.md, references/api.md and the installer now link to `https://docs.hiapi.ai/models/video/seedance-2.5/`.
+- **Soft upgrade**: `latestVersion` is 1.2.2 and `minimumVersion` remains 1.2.0; the link fix changes no request or pricing behaviour. This release also ships the default API host change below, which was merged after 1.2.1.
 - Default `HIAPI_BASE_URL` and `HIAPI_SITE_URL` now point at `https://api.hiapi.sh`. `https://api.hiapi.ai` keeps working during the transition; set either variable to override.
 
 ## 1.2.1 — 2026-11-07

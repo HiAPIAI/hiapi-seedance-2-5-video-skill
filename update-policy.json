@@ -1,11 +1,11 @@
 {
   "id": "hiapi-seedance-2-5-video",
-  "version": "1.2.1",
+  "version": "1.2.2",
   "updatePolicy": {
-    "latestVersion": "1.2.1",
+    "latestVersion": "1.2.2",
     "minimumVersion": "1.2.0",
     "updateCommand": "npx -y github:HiAPIAI/hiapi-seedance-2-5-video-skill -y",
-    "notice": "Seedance 2.5 skill 1.2.1 fixes price estimates and contract checks: public endpoints moved to api.hiapi.ai.",
+    "notice": "Seedance 2.5 skill 1.2.2 fixes the model documentation links (seedance-2.5) and defaults to the api.hiapi.sh API host. 1.2.1 fixed price estimates and contract checks.",
     "requiredNotice": "Versions before 1.2.0 reject automatic reference-video duration and underestimate reference-video charges. Update to 1.2.0 before creating a new paid task. Existing task recovery and non-billing validation remain available."
   }
 }

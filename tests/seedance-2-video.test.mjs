@@ -29,7 +29,7 @@ import {
 
 test("runtime and package versions stay aligned", () => {
   const packageJson = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
-  assert.equal(SKILL_VERSION, "1.2.1");
+  assert.equal(SKILL_VERSION, "1.2.2");
   assert.equal(SKILL_VERSION, packageJson.version);
 });
 
